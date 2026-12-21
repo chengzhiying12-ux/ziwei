@@ -1,0 +1,6 @@
+City search data adapted from GeoNames, https://www.geonames.org/
+Source files cities15000.zip and admin1CodesASCII.txt
+https://download.geonames.org/export/dump/
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+We selected city names, administrative areas, time zones and longitudes, rounded coordinates, added common name variants and reformatted the records for browser use. GeoNames does not endorse this site. Coordinates represent city centers, not street addresses.
