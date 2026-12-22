@@ -4,6 +4,8 @@
 
 Xingjian is a free Chinese astrology calculator. It gives a plain-English reading of a Zi Wei Dou Shu birth chart, sometimes called Purple Star Astrology. Start with a fictional example if you’re curious about what the reading looks like.
 
+[Find your Chinese birth hour](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/?src=github) · [Compare 8:59 am and 9:01 am](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/clock/?src=github)
+
 ## What you can explore
 
 - Compare six strengths within one chart. Select a row for a real-life example.
@@ -16,6 +18,8 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 Use the clock time at your birthplace. The English calculator accepts AM/PM, 24-hour time and approximate time ranges. Choose a city to check the local offset on your birth date. Historical time-zone coverage varies by browser. You can enter an offset yourself.
 
 The chart is calculated in your browser. No account or payment is required. The calculator does not send your birth details to a server. Saving a chart is optional and stores the details in that browser. The share button links to the public calculator. The [city data](https://chengzhiying12-ux.github.io/ziwei/en/licenses/geonames.txt) is adapted from GeoNames under CC BY 4.0.
+
+Optional usage counts are off until you agree. The owner can see a random browser identifier, time, source, language, and whether you opened a reading. You may share a nickname, turn counts off or remove your entries. The readings and birth information stay on your device. Usage records are kept for 90 days.
 
 This repository contains the published website. Please keep private birth details out of public issues. Astrology is a traditional practice for reflection and entertainment. It cannot establish what will happen in your life.
 
