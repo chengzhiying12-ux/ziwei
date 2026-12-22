@@ -423,6 +423,10 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .etools{gap:9px}.esex{gap:7px}.eswitch button{font-size:.84rem}.edef{font-size:.88rem}
 }
 @media(prefers-reduced-motion:reduce){.xen *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.emast.epromo h1{font-size:clamp(2.63rem,3.72vw,3.95rem);line-height:1.05;white-space:normal;text-wrap:balance;max-width:18ch;margin-bottom:10px}
+.emast.epromo small{display:block;margin-top:8px;color:var(--teal);font-size:.86rem;line-height:1.45}
+.emast.epromo .emobile-crane{display:none}
+@media(max-width:750px){.emast.epromo h1{font-size:clamp(2.1rem,8.4vw,2.84rem);max-width:100%;letter-spacing:-.04em}.emast.epromo small{font-size:.78rem}}
 
 .ereport{width:min(92%,1120px);margin:30px auto 48px;font-size:1.02rem}
 .ertop,.ertop>div,.ertop button,.eexample,.eexample>*,.ernext,.ernext button,.erend,.ereras button,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
@@ -569,3 +573,11 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .ertouch button,.ertouch label{font-size:.845rem}
 }
 @media(max-width:345px){.ertouch button,.ertouch label{font-size:.79rem}.xen .pyramid .stoneStack{--pyramid:calc(100% - 122px)}.xen .stoneCaption b{font-size:.77rem}}
+.eyearrange{font-size:.92rem;color:#496873;line-height:1.5}
+.eyfocus{max-width:540px;margin-bottom:26px}
+.eyfocus button{min-height:45px;gap:9px}
+.eytopic h1{text-wrap:balance}
+.eytopic .ernote{margin:22px 0 15px}
+@media(max-width:500px){.eyfocus{margin:14px 0 22px}.eyfocus button{gap:5px;padding:9px 3px;font-size:.88rem}.ertouch>div:first-child button{flex:.84}.eyearrange{font-size:.82rem}}
+@media(max-width:350px){.eyfocus button svg{display:none}}
+@media print{.xen .eytopic[hidden]{display:block!important}.eytopic{break-inside:avoid;margin-bottom:24px}.eyfocus{display:none}}

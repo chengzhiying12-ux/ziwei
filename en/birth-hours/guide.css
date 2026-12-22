@@ -1,0 +1,21 @@
+.hourbox{margin:18px 0 21px;padding:19px 20px;border:1px solid #c5dfdc;border-radius:15px;background:#f2f9f6;font-size:16px}
+.hourbox h2{font:650 17px/1.35 DM,system-ui,sans-serif;margin:0 0 5px;letter-spacing:0}
+.hourbox p{margin:4px 0 12px;line-height:1.45;color:#345968}
+.timepick{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:12px 0}
+.timepick input{box-sizing:border-box;min-width:140px;flex:1 1 155px;border:1px solid #81b7b1;border-radius:9px;padding:9px 12px;background:white;font:600 19px/1.45 DM,sans-serif;color:#103e54;min-height:48px}
+.timechoices{display:flex;gap:9px;margin:16px 0}
+.timechoices button,.shareclock{border:1px solid #94bfbc;color:#116760;background:#fff;font:650 16px/1.4 DM,sans-serif;padding:11px 14px;cursor:pointer;border-radius:9px}
+.timechoices button{min-height:46px;flex:1}
+.timechoices button:hover,.shareclock:hover{border-color:#0f6665}
+.timechoices button[aria-pressed=true]{background:#0f6665;color:white;border-color:#0f6665}
+.timechoices button:focus-visible,.timepick input:focus-visible,.shareclock:focus-visible,.timepick button:focus-visible{outline:3px solid #bd5043;outline-offset:3px}
+.timepick button{background:none;border:none;padding:9px 6px;text-decoration:underline;color:#186268;font:540 14px DM,sans-serif;cursor:pointer;min-height:44px}
+#clock-result{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:15px;row-gap:3px;line-height:1.45;padding-top:14px;border-top:1px solid #c6deda}
+#clock-result strong{font:570 30px/1.2 News,Georgia,serif;color:#175952}#clock-result span{font-weight:550}
+#clock-result small{flex-basis:100%;color:#436175;font-size:15px}
+p#sample-copy{color:#133d52;font:540 21px/1.37 News,Georgia,serif;margin:13px 0 0;border-left:3px solid #b44738;padding-left:12px}
+.share-guide{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:12px}.share-guide input{width:100%;padding:8px 10px;border-radius:7px;border:1px solid #bad6d3;font-size:16px}
+.share-guide small{color:#426273;font-size:14px}
+#test{scroll-margin-top:20px}
+@media(max-width:520px){.hourbox{padding:16px}.timechoices button{font-size:15px;padding:10px}.timepick input{max-width:100%}h1{font-size:clamp(38px,10.6vw,49px)}.go{font-size:16px;padding:12px 17px}}
+@media print{.share-guide,.timechoices,.timepick,.go{display:none!important}}

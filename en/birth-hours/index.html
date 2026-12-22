@@ -1,20 +1,28 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What’s your Chinese birth hour? All 12 time ranges | Xingjian</title>
 <meta name="description" content="Check the twelve traditional Chinese two-hour periods by local clock time, from Rat to Pig, then try a free Zi Wei Dou Shu reading in English.">
-<meta name="referrer" content="no-referrer"><meta property="og:type" content="article"><meta property="og:title" content="Which of the 12 Chinese birth hours is yours?">
+<meta name="google" content="notranslate"><meta property="og:url" content="https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/"><meta name="twitter:card" content="summary_large_image"><meta name="referrer" content="no-referrer"><meta property="og:type" content="article"><meta property="og:title" content="Which of the 12 Chinese birth hours is yours?">
 <meta property="og:image" content="https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/twelve-hours.jpg">
 <meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500">
 <link rel="canonical" href="https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/"><link rel="icon" href="../favicon.svg">
-<style>
+<link rel="stylesheet" href="./guide.css"><style>
 @font-face{font-family:DM;src:url(../art/dm-sans.woff2)}@font-face{font-family:News;src:url(../art/newsreader.woff2)}
 *{box-sizing:border-box}body{margin:0;font:17px/1.6 DM,system-ui,sans-serif;color:#143c52;background:linear-gradient(155deg,#f2f9f7,#fff 62%)}main{width:min(92%,1100px);margin:auto}header,footer{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid #c9dedf}header a:first-child{display:flex;gap:10px;align-items:center;text-decoration:none;font:600 28px News,serif;color:#173e50}article{padding:clamp(28px,6vw,80px) 0;display:grid;grid-template-columns:1fr 47%;align-items:start;gap:6%}h1,h2{font:550 clamp(42px,5.3vw,68px)/1.02 News,Georgia,serif;letter-spacing:-.035em;margin:18px 0}h2{font-size:32px;margin-top:36px}a{color:#106e68;text-underline-offset:4px}.tag{font-size:13px;color:#11665f;letter-spacing:.13em;font-weight:700}.go{color:white;background:#136d66;font-weight:650;display:inline-block;padding:13px 22px;border-radius:10px;text-decoration:none;margin:5px 0}figure{margin:0 0 22px}figure img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 14px 40px #133b5012}figcaption,footer{font-size:14px;color:#426474;margin-top:14px}footer{border-top:1px solid #c9dedf;border-bottom:0;padding-bottom:35px}summary{cursor:pointer;color:#106e68}ul{list-style:none;padding:0}li{padding:6px 0;border-bottom:1px solid #dcebec}li b{display:inline-block;min-width:30%}@media(max-width:750px){article{display:flex;flex-direction:column}figure{width:100%;margin-top:14px}.secondary{display:none}header,footer{font-size:14px;flex-wrap:wrap}header a:first-child{font-size:24px}h1{font-size:44px}}
 </style></head>
 <body><main><header><a href="../"><img data-pin-nopin="true" width="38" height="38" alt="" src="../favicon.svg">Xingjian</a><a href="../birth-time/">Birth time guide</a></header>
 <article><div><div class="tag">CHINESE ASTROLOGY</div><h1>What’s your Chinese birth hour?</h1>
-<p>Born at <strong>8:59 am</strong>? That’s the Dragon hour. At <strong>9:01 am</strong>, it’s the Snake hour. Those two minutes can change the way stars are placed in a Zi Wei Dou Shu chart.</p>
-<a class="go" href="../?src=shared">Read my free chart in English →</a>
-<p>Use the local clock time on your birth record. Birth details stay on your device. No sign-up.</p>
+<section class="hourbox" id="guide-clock" hidden>
+<h2><label for="clock-time">Try your birth time</label></h2>
+<p>Use the local time on your birth record. This example starts at 8:59 am.</p>
+<div class="timepick"><input id="clock-time" type="time" step="60" autocomplete="off" value="08:59"><button id="clock-default" type="button" hidden>Clear time</button></div>
+<div id="clock-result" aria-live="polite" aria-atomic="true"></div>
+</section>
+<p>At 8:59 am you’re in the Dragon hour. At 9:01 am you’re in the Snake hour. That change can move stars in your Zi Wei Dou Shu chart.</p>
+<a class="go" href="../">Read my free chart in English →</a>
+<div class="share-guide"><button class="shareclock" type="button" id="share-clock" hidden>Share this guide</button>
+<input hidden readonly id="share-link" aria-label="Public link"><small id="share-status" role="status"></small></div>
+<p>Your time stays on this device. No birthday, city or account needed to check the hour.</p>
 <details><summary>Read all 12 time ranges as text</summary><ul>
 <li><b>Rat</b>11 pm – 12:59 am</li>
 <li><b>Ox</b>1 – 2:59 am</li>
@@ -35,9 +43,9 @@
 <p>Try 8:59 am and 9:01 am using the same date and city. Keep the default clock setting. Compare the first few lines of both readings. If you use a local solar time correction, check the adjusted time before using this chart.</p>
 <p>If you don’t know your birth time, <a href="../#sample">try a fictional example</a> first.</p>
 </div>
-<figure><a href="../?src=shared"><img width="1000" height="1500" src="twelve-hours.jpg" alt="Local clock times for the 12 Chinese birth hours from Rat at 11 pm through Pig at 9 pm. A text list is available on this page." data-pin-url="https://chengzhiying12-ux.github.io/ziwei/en/?src=pinterest" data-pin-description="Find your Chinese birth hour from your local birth time. Open your free Zi Wei Dou Shu chart in plain English."></a>
+<figure><a href="../"><img width="1000" height="1500" src="twelve-hours.jpg" alt="Local clock times for the 12 Chinese birth hours from Rat at 11 pm through Pig at 9 pm. A text list is available on this page." data-pin-url="https://chengzhiying12-ux.github.io/ziwei/en/?src=pinterest" data-pin-description="Find your Chinese birth hour from your local birth time. Open your free Zi Wei Dou Shu chart in plain English."></a>
 <figcaption>These ranges use clock time. <a href="twelve-hours.jpg" download>Save the hour chart</a></figcaption></figure>
 </article>
-<footer>For reflection and entertainment. <a class="go" href="../?src=shared">Explore my birth chart →</a></footer>
+<footer>For reflection and entertainment. <a href="../licenses/credits.txt">Credits &amp; licenses</a> <a class="go" href="../">Explore my birth chart →</a></footer>
 </main>
-<script>const s=new URLSearchParams(location.search).get("src");if(["pinterest","instagram","youtube","facebook","reddit","google","bing","github"].includes(s)){document.querySelectorAll('a[href="../?src=shared"]').forEach(a=>a.href="../?src="+s);document.querySelector("[data-other]").href="clock/?src="+s}</script></body></html>
+<script type="module" src="./hour-tools.js"></script></body></html>
