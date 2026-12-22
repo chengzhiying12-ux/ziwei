@@ -269,8 +269,8 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .eform fieldset{margin:0;padding:0;border:0;min-width:0}
 .elabel{margin-bottom:6px;line-height:1.4;gap:5px;font-size:.93rem;font-weight:640;color:var(--navy)}
 .elabel em{color:var(--soft);font-size:.82rem;font-weight:430;font-style:normal;margin-left:4px}
-.elabel button,.eoptions summary,.eactions>button{font-weight:550;color:var(--teal);font-size:.836rem}
-.elabel button:hover,.eactions>button:hover,.etextlink:hover{text-decoration:underline;text-underline-offset:4px}
+.elabel button,.eoptions summary{font-weight:550;color:var(--teal);font-size:.836rem}
+.elabel button:hover,.etextlink:hover{text-decoration:underline;text-underline-offset:4px}
 .einline{gap:11px}.einline i{height:12px;width:1px;background:var(--line)}
 .edate,.eclock,.emanual{display:grid;align-items:center;gap:10px;grid-template-columns:minmax(0,1.44fr) minmax(0,.85fr) minmax(0,1fr)}
 .eclock{grid-template-columns:repeat(3,minmax(0,1fr))}.eclock.military,.emanual{grid-template-columns:repeat(2,minmax(0,1fr))}.emanual small{grid-column:1/-1}
@@ -308,7 +308,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .eerror,.eform .ewarn{color:var(--deep);font-weight:540}.eerror{font-size:.925rem;border-left:3px solid var(--red);padding:6px 10px;background:#fff2ed}
 .xen .eprimary{justify-content:center;gap:13px;font:620 1.045rem/1.4 var(--normal);color:white;letter-spacing:.002em;background:linear-gradient(110deg,#b33834,#c0483d 50%,#b63832);box-shadow:0 7px 18px #9b383427,inset 0 0 0 1px #a6322f33;min-height:55px;border-radius:10px;padding:12px 24px;text-decoration:none;transition:transform .22s,box-shadow .22s}
 .xen .eprimary:hover{background:#aa3432;box-shadow:0 7px 20px #9b383442;color:white;transform:translateY(-1px)}
-.eactions{gap:10px;color:#476577;font-size:.81rem;margin-top:-1px}.eactions>*{gap:6px}.eactions>button{font-weight:650}
+.eactions{justify-content:center;gap:10px;color:#476577;font-size:.81rem;margin-top:-1px}.eactions>*{gap:6px}
 .eart{text-align:center;position:relative;min-width:0}
 .eorb{width:100%;max-width:710px;margin:0 auto;aspect-ratio:1;position:relative}
 .eorb .wheel{left:50%;top:50%;width:104%}
@@ -358,12 +358,12 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 @media(max-width:1120px){
  .xen{--max:91%}.ehero{gap:4%}.xen .ebar>nav{gap:24px}.etools{gap:12px}.etools a{padding-left:12px}
  .eorb .wheel{width:108%}.elegend{font-size:.82rem;transform:translateY(17px)}.xen .efooter{font-size:.8rem}
- .eactions{font-size:.77rem}.eactions>button{font-size:.82rem}
+ .eactions{font-size:.77rem}
 }
 @media(max-width:960px){
  .etools>button span{display:none}.xen .ebrand{font-size:1.83rem}
  .ehero{grid-template-columns:minmax(385px,47%) minmax(0,1fr);gap:3.5%}
- .emast h1{font-size:3.18rem}.eintro .eactions{gap:6px;font-size:.72rem}.eactions>button{font-size:.78rem}.elegend{font-size:.8rem}
+ .emast h1{font-size:3.18rem}.eintro .eactions{gap:6px;font-size:.72rem}.elegend{font-size:.8rem}
  .eorb .palaceKeys button{font-size:1.35vw}
  .efooter>div+div{gap:12px}.efooter>div:first-child{max-width:47%}
 }
@@ -408,7 +408,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .eselect select,.elng,.einput{padding:0 9px;height:47px;font-size:16px}
  .eselect select{padding-right:22px}.eselect svg{right:7px;width:14px}.einput{gap:7px;padding:0 12px}
  .eswitch button{height:44px}.eform .eactions{flex-direction:column;gap:5px;font-size:.79rem;margin-top:-3px}
- .eactions>button{font-size:.94rem;min-height:38px}
+ 
  .eoptions summary{min-height:31px}.eform .eprimary{min-height:52px;margin-top:-3px}
  .erepeat .eselect select{padding-right:28px}.elegend{font-size:.78rem;gap:7px}
  .elegend>div{gap:6px}.elegend>div p{font-size:.87rem}
@@ -427,43 +427,14 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .emast.epromo small{display:block;margin-top:8px;color:var(--teal);font-size:.86rem;line-height:1.45}
 .emast.epromo .emobile-crane{display:none}
 @media(max-width:750px){.emast.epromo h1{font-size:clamp(2.1rem,8.4vw,2.84rem);max-width:100%;letter-spacing:-.04em}.emast.epromo small{font-size:.78rem}}
-/* A public example with text and the project dial only. */
-.xen.eyearpage:before{background:none}
-.eyguide{width:min(91%,1020px);margin:46px auto 68px;line-height:1.66}
-.eyguide>header{max-width:730px}
-.eyguide h1{font-size:clamp(2.75rem,6.6vw,5rem);line-height:1.02;margin:18px 0 13px;letter-spacing:-.048em}
-.eyguide>header p:last-child{font-size:1.095rem;max-width:620px;color:#3a5868}
-.eypick{display:flex;gap:9px;margin:26px 0 14px;max-width:530px}
-.eypick button{display:inline-flex;align-items:center;justify-content:center;gap:9px;flex:1;padding:11px 14px;font:600 1rem/1.35 var(--normal);background:#fff;color:var(--teal);border:1px solid #a7cbcb;border-radius:28px}
-.eypick button[aria-pressed=true]{color:white;background:#0d635f;border-color:#0d635f}
-.eyhook,.eylabel,.eyspread article>div{display:flex;align-items:center;justify-content:space-between;gap:18px}
-.eyhook{background:linear-gradient(118deg,#102e44,#0b4b55);padding:34px 36px;border-radius:16px;color:#ecffff}
-.eyhook h2{color:#ffdfa8;font-size:clamp(1.85rem,3.1vw,2.6rem);margin-bottom:7px;line-height:1.12}
-.xen .eyhook .eprimary{flex:0 0 auto;min-width:225px;width:auto;padding:13px 20px;font-size:1rem;background:#ffdfa8;color:#102e44;box-shadow:none}
-.eylabel{margin:32px 0 14px;align-items:baseline;color:#486474;font-size:.9rem}
-.eylabel span:first-child{font:580 1.7rem/1.2 var(--serif);color:var(--navy)}
-.eyspread{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.eyspread article{padding:clamp(20px,3vw,32px);border:1px solid #bad2d7;background:rgba(255,255,255,.94);border-radius:15px;display:flex;flex-direction:column;min-width:0}
-.eyspread article>div{border-bottom:1px solid #d4e2e3;padding-bottom:13px;gap:5px;flex-wrap:wrap}
-.eyspread article>div strong{font:550 2rem/1 var(--serif);color:#12665f}
-.eyspread article>div small{font-size:.86rem;color:#456575}
-.eyspread h2,.eypost h2{font-size:clamp(1.6rem,2.5vw,2.1rem);line-height:1.2;margin:19px 0 12px}
-.eyspread article>p{padding-bottom:20px}
-.eyspread aside{font-size:.96rem;background:#edf7f5;color:#1c454c;padding:15px 19px;margin-top:auto;border-left:3px solid var(--teal)}
-.eyspread article+article aside{background:#fff6ed;border-color:#bc6c39}
-.eypost{margin:35px 0 0;max-width:76ch}
-.eypost p+p{margin-top:11px}.eypost .etextlink{margin-top:20px}
-@media (max-width:960px){.xen .ebar>nav{gap:15px}.ebar>nav a{font-size:.86rem}}
-@media (max-width:800px){.eyguide{width:var(--max);margin:30px auto 50px}.eyspread{grid-template-columns:1fr}.eyhook{display:block;padding:24px}.xen .eyhook .eprimary{margin-top:18px;width:100%;min-width:0}.eypick button{font-size:.93rem;gap:6px;padding:11px 5px}.eyguide>header p:last-child{font-size:1rem}.eylabel{display:block;margin:28px 0 12px}.eylabel span+span{display:block;margin-top:4px}.eyspread h2{margin-top:14px}}
-@media(max-width:365px){.eypick button svg{display:none}.eyhook{padding:20px}.eyspread article{padding:17px}.eyguide h1{font-size:2.42rem}}
 
 .ereport{width:min(92%,1120px);margin:30px auto 48px;font-size:1.02rem}
-.ertop,.ertop>div,.ertop button,.eexample,.eexample>*,.ernext,.ernext button,.erend,.ereras button,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
-.eexample,.ertop,.ernext,.erend,.erindex button,.ereras button{justify-content:space-between}
+.ertop,.ertop>div,.ertop button,.ernext,.ernext button,.erend,.ereras button,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
+.ertop,.ernext,.erend,.erindex button,.ereras button{justify-content:space-between}
 .ertop{font-size:.87rem;flex-wrap:wrap;gap:5px;color:#385d6d}.ertop button{padding:7px 2px;color:var(--teal);font-weight:580}
 .ertop>div{gap:18px}.ertop>div>button+span{border-left:1px solid var(--line);padding-left:16px}
-.eexample{font-size:.9rem;color:var(--teal);background:#e4f2f2;border-radius:9px;padding:11px 17px;margin-bottom:17px}
-.eexample button{font-weight:660}.erpaper{margin-top:13px;scroll-margin-top:12px}
+
+.erpaper{margin-top:13px;scroll-margin-top:12px}
 .ertabs{display:flex;align-items:stretch;justify-content:space-evenly;gap:4px;min-height:59px;padding:0 17px;overflow-x:auto;scrollbar-width:thin;overscroll-behavior-x:contain;scrollbar-color:#a9c3c6 transparent;border-radius:16px 16px 0 0;background:linear-gradient(105deg,#f0f7f7,#e6f2f2);border-bottom:1px solid #b8d5d8}
 .ertabs>span{display:contents}
 .ertabs button{padding:0 8px;display:flex;align-items:center;justify-content:center;gap:6px;color:#345769;font-size:.925rem;font-weight:540;white-space:nowrap;position:relative}
@@ -546,7 +517,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .erpaper{margin-top:8px;scroll-margin-top:6px}.ertop{font-size:.82rem;margin-top:8px}
  .ertop>div+div{width:100%;justify-content:space-between;gap:6px}.ertop>div>button+span{padding-left:9px}
  .ertop button{white-space:nowrap;gap:4px}.ertabs{justify-content:flex-start;min-height:51px;padding:0 10px;gap:3px}
- .ertabs button{font-size:.89rem}.eexample{font-size:.81rem;align-items:flex-start;flex-wrap:wrap;gap:6px}
+ .ertabs button{font-size:.89rem}
  .erchapter h1{font-size:clamp(1.95rem,7.7vw,2.45rem);margin:13px 0 16px}
  .erchapter .elede,.ercall{font-size:1rem;line-height:1.7}.ercall{margin:18px 0;padding-left:13px}.ercall .etextlink{margin-left:0}
  .xen .ercontent .ersub{font-size:1.55rem;margin:24px 0 7px}
@@ -570,7 +541,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .eprompt{padding:21px}.eprompt .eprimary{padding-inline:14px}
 }
 @media(max-width:490px){.xen .stoneCaption svg{display:none}.xen .pyramid .stoneCaption{padding-left:6px}.xen .stoneCaption b{font-size:.84rem}.xen .stoneCaption em{font-size:.72rem}}
-@media(max-width:370px){.ertop>div+div button svg{display:none}.xen .pyramid .stoneStack{--pyramid:calc(100% - 120px)}.eexample svg{display:none}}
+@media(max-width:370px){.ertop>div+div button svg{display:none}.xen .pyramid .stoneStack{--pyramid:calc(100% - 120px)}}
 @media print{
  .xen,.xen .erpaper,.xen .ereport,.xen .ercontent{background:white!important;box-shadow:none!important;border:0!important;overflow:visible!important;width:100%!important;padding:0!important;margin:0!important}
  .xen:before,.xen:after,.xen header,.xen .ertabs,.xen .erextra,.xen .ertop button,.xen .ertime,.xen .efooter,.xen .erend,.xen button,.xen .pyramidLayout,.xen .erindex,.xen .erbasis,.xen .eryear-key,.xen .etoast,.xen .escrim{display:none!important}

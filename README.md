@@ -1,14 +1,12 @@
 # Xingjian · Free Zi Wei Dou Shu calculator
 
-[Get a reading in English](https://chengzhiying12-ux.github.io/ziwei/en/) · [Open the sample chart](https://chengzhiying12-ux.github.io/ziwei/en/#sample) · [中文排盘](https://chengzhiying12-ux.github.io/ziwei/)
+[Get a reading in English](https://chengzhiying12-ux.github.io/ziwei/en/) · [中文排盘](https://chengzhiying12-ux.github.io/ziwei/)
 
-Xingjian is a free Chinese astrology calculator. It gives a plain-English reading of a Zi Wei Dou Shu birth chart, sometimes called Purple Star Astrology. Start with a fictional example if you’re curious about what the reading looks like.
+Xingjian is a free Chinese astrology calculator. It gives a plain-English reading of a Zi Wei Dou Shu birth chart, sometimes called Purple Star Astrology.
 
 [Find your Chinese birth hour](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/?src=github) · [Compare 8:59 am and 9:01 am](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/clock/?src=github)
 
 ## What you can explore
-
-[Career, love or money? Compare one fictional chart in 2026 and 2027](https://chengzhiying12-ux.github.io/ziwei/en/this-year/?src=github) without entering any birth details.
 
 - See your year in [career](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=career), [love](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=love) or [money](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=money).
 
@@ -29,6 +27,6 @@ This repository contains the published website. Please keep private birth detail
 
 ## 星鉴紫微斗数
 
-[中文版](https://chengzhiying12-ux.github.io/ziwei/)和[英文版](https://chengzhiying12-ux.github.io/ziwei/en/)均可免费使用。出生资料在浏览器内计算。第一次使用可以先看[虚构示例](https://chengzhiying12-ux.github.io/ziwei/en/#sample)，无需填写自己的生日。
+[中文版](https://chengzhiying12-ux.github.io/ziwei/)和[英文版](https://chengzhiying12-ux.github.io/ziwei/en/)均可免费使用。出生资料在浏览器内计算。填写出生资料后即可查看本人的解读。
 
 [Artwork credits and software licenses](https://chengzhiying12-ux.github.io/ziwei/en/licenses/credits.txt)
