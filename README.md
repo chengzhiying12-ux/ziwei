@@ -8,6 +8,8 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 
 ## What you can explore
 
+[Career, love or money? Compare one fictional chart in 2026 and 2027](https://chengzhiying12-ux.github.io/ziwei/en/this-year/?src=github) without entering any birth details.
+
 - See your year in [career](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=career), [love](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=love) or [money](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=money).
 
 - Compare six strengths within one chart. Select a row for a real-life example.
