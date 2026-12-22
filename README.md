@@ -9,7 +9,6 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 ## What you can explore
 
 - See your year in [career](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=career), [love](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=love) or [money](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=money).
-
 - Compare six strengths within one chart. Select a row for a real-life example.
 - Read about twelve areas of life, including work, money, relationships, family and moving.
 - Look back at past years and explore the themes for this year and the next five.
@@ -19,14 +18,24 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 
 Use the clock time at your birthplace. The English calculator accepts AM/PM, 24-hour time and approximate time ranges. Choose a city to check the local offset on your birth date. Historical time-zone coverage varies by browser. You can enter an offset yourself.
 
-The chart is calculated in your browser. No account or payment is required. The calculator does not send your birth details to a server. Saving a chart is optional and stores the details in that browser. The share button links to the public calculator. The [city data](https://chengzhiying12-ux.github.io/ziwei/en/licenses/geonames.txt) is adapted from GeoNames under CC BY 4.0.
+You can read your chart for free without an account. The calculator runs in your browser. Your birth details and reading stay on your device. The share button opens the public calculator without those details. The [city data](https://chengzhiying12-ux.github.io/ziwei/en/licenses/geonames.txt) is adapted from GeoNames under CC BY 4.0.
 
-Optional usage counts are off until you agree. The owner can see a random browser identifier, time, source (including a poster topic when present), language, and whether you opened a reading. You may share a nickname, turn counts off or remove your entries. The readings and birth information stay on your device. Usage records are kept for 90 days.
+**Returning to a reading.** In English, save a chart to open it later in the same browser. The Chinese version remembers the latest reading and section on this device for 7 days by default. You can clear it or switch this off. Manually saved charts are separate. Clearing browser data can remove both.
+
+**Usage counts.** By default, the site adds visits and opened readings to daily totals by site, language and source. These totals count actions without assigning you an ID. You can turn counts off in the footer.
+
+**Optional details.** If you turn on detailed records, the owner can also see a random browser ID, the time of each visit or reading and any nickname you choose to share. You can delete those records in the footer. Usage data is kept for up to 90 days.
 
 This repository contains the published website. Please keep private birth details out of public issues. Astrology is a traditional practice for reflection and entertainment. It cannot establish what will happen in your life.
 
 ## 星鉴紫微斗数
 
-[中文版](https://chengzhiying12-ux.github.io/ziwei/)和[英文版](https://chengzhiying12-ux.github.io/ziwei/en/)均可免费使用。出生资料在浏览器内计算。填写出生资料后即可查看本人的解读。
+[中文版](https://chengzhiying12-ux.github.io/ziwei/)和[英文版](https://chengzhiying12-ux.github.io/ziwei/en/)均可免费使用。出生资料在浏览器内计算。分享链接不含生日和命盘。
+
+**微信里点了返回怎么办？** 中文版会保留填好的资料。如果关掉了网页，7 天内用同一台手机、同一个微信或浏览器打开原网址，点「继续上次解读」，就能回到上次看的栏目。换手机、换网址或清理缓存后，可能找不到这条记录。
+
+**想保留多份命盘？** 点「保存命盘」，以后从「我的命盘」打开。共用设备可以关掉「记住上次排盘」，也可以单独清除最近一次记录。手动保存的命盘要在「我的命盘」里删除。
+
+**站主能看到什么？** 默认只按天汇总进站和看盘次数，区分站点、语言和来源。你可以在页尾关闭统计。主动开启详细记录后，站主才能看到随机编号、时间和你自愿填写的昵称。详细记录可在页尾删除。统计最多保留 90 天。
 
 [Artwork credits and software licenses](https://chengzhiying12-ux.github.io/ziwei/en/licenses/credits.txt)
