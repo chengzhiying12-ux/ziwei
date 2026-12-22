@@ -16,6 +16,20 @@ export function shareAddress(canonical){
  u.search="?src=shared";u.hash="";
  return u.href;
 }
+// Pass a public directory label through to the calculator. Never forward a
+// referring URL, the clock entry or any other parameters.
+export function guideChannel(href,referrer){
+ const allowed=new Set(["pinterest","instagram","youtube","facebook","reddit","google","bing","github","threads","tiktok","linkedin","x","shared","bluesky","producthunt","techtools","astrodir","nosignup"]);
+ const u=new URL(href),src=u.searchParams.get("src")||u.searchParams.get("utm_source");
+ if(allowed.has(src))return src;
+ try{
+   const host=new URL(referrer).hostname;
+   if(/(^|\.)nosignuptools\.com$/.test(host))return "nosignup";
+   if(/(^|\.)techtools\.cz$/.test(host))return "techtools";
+   if(/(^|\.)theastrologydirectory\.com$/.test(host))return "astrodir";
+ }catch{/* A referrer may be unavailable. */}
+ return null;
+}
 export function startGuide(doc,nav,href){
  const input=doc.querySelector("#clock-time"),result=doc.querySelector("#clock-result");
  const options=Array.from(doc.querySelectorAll("[data-time]"));
@@ -59,11 +73,10 @@ export function startGuide(doc,nav,href){
    try{await nav.clipboard.writeText(url);status.textContent="Link copied. No personal details included."}
    catch{fallback.value=url;fallback.hidden=false;fallback.select();status.textContent="Copy the link above. No personal details included."}
  });
- const allowed=new Set(["pinterest","instagram","youtube","facebook","reddit","google","bing","github","threads","tiktok","linkedin","x","shared","bluesky","producthunt"]);
- const u=new URL(href),src=u.searchParams.get("src")||u.searchParams.get("utm_source");
+ const src=guideChannel(href,doc.referrer);
  for(const a of doc.querySelectorAll("a[data-other],a.go,figure>a,header>a")){
    const dest=new URL(a.getAttribute("href"),canonical);
-   if(allowed.has(src))dest.search="?src="+src;
+   if(src)dest.search="?src="+src;
    else dest.search="";
    a.href=dest.href;
  }
