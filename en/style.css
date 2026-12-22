@@ -71,15 +71,16 @@
  .stoneStory{background:none;padding-left:14px}
 }
 
-.app .xusage{font-family:var(--normal,inherit);font-size:13px;line-height:1.6;display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap;position:relative;margin:8px auto;width:min(89%,1160px);color:#39596a;text-align:left;letter-spacing:0}
+.app .xusage{font-family:var(--normal,inherit);font-size:13px;line-height:1.6;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;position:relative;margin:8px auto;width:min(89%,1160px);color:#39596a;text-align:left;letter-spacing:0}
 .app .xusage.xu-box{background:rgba(249,253,253,.96);border:1px solid #c6dedf;border-radius:12px;padding:14px 20px;margin:15px auto 20px;justify-content:space-between;gap:16px}
-.app .xusage.xu-box>div:first-child{flex:1 1 400px}.app .xusage strong{color:#194050;font-size:14px}
+.app .xusage details{max-width:580px}.app .xusage summary{font-size:14px;color:#136869;cursor:pointer;padding:6px 0}
+.app .xusage details p{margin-bottom:10px}.app .xusage .xu-options{font-size:14px;line-height:1.7;overflow-wrap:anywhere}
 .app .xusage p{margin:2px 0;line-height:1.55;font:inherit}
 .app .xusage .xu-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .app .xusage button,.app .xusage input{background:white;border:1px solid #a2c6c7;border-radius:6px;min-height:38px;padding:7px 16px;font:600 13px/1.4 var(--normal,system-ui);color:#125f5f}
 .app .xusage button:hover{background:#e4f5f2;border-color:#4b878a}
 .app .xusage button:disabled{opacity:.55}
-.app .xusage .xu-link{background:transparent;border:0;padding:4px 0;min-height:28px;text-decoration:underline;text-underline-offset:4px;color:#326369;font-weight:500}
+.app .xusage .xu-link{background:transparent;border:0;padding:4px 0;min-height:40px;text-decoration:underline;text-underline-offset:4px;color:#326369;font-weight:500}
 .app .xusage .xu-options{display:grid;gap:8px;justify-items:start;flex-basis:100%}.app .xusage span[role=status]{color:#905023}
 .app .xusage input{width:190px;max-width:100%;font-size:16px;font-weight:400}
 @media(max-width:680px){.app .xusage.xu-box{padding:12px 15px;gap:12px}.app .xusage .xu-buttons{flex:1 1 100%}.app .xusage .xu-buttons button{flex:auto;padding:9px 8px;min-height:41px}.app .xusage input{width:100%}}
