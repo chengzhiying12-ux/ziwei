@@ -428,6 +428,17 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .emast.epromo small{display:block;margin-top:8px;color:var(--teal);font-size:.86rem;line-height:1.45}
 .emast.epromo .emobile-crane{display:none}
 @media(max-width:750px){.emast.epromo h1{font-size:clamp(2.1rem,8.4vw,2.84rem);max-width:100%;letter-spacing:-.04em}.emast.epromo small{font-size:.78rem}}
+.eresume,.eresume button,.eform label.ekeep{display:flex;align-items:center}
+.eresume{margin:16px 0 0;background:#e8f5f3;border:1px solid #bddad8;border-radius:10px;padding:4px}
+.eresume button{gap:10px;min-height:43px;text-align:left;padding:5px 12px;color:var(--teal);font-size:.91rem;font-weight:650}
+.eresume button:first-child{flex:1}
+.eresume button+button{border-left:1px solid #bddad8;color:#496674;font-size:.84rem;font-weight:540}
+.eresume button:hover{color:var(--deep)}
+.eresume button span{flex:1;line-height:1.35}
+.eresume small{display:block;font-size:.82rem;font-weight:450;color:#385e70}
+.eform label.ekeep{gap:9px;cursor:pointer;color:#365e69;line-height:1.4;font-size:.862rem;min-height:27px}
+.ekeep input{width:17px;height:17px;flex-shrink:0;accent-color:var(--teal);margin:0}
+@media(max-width:430px){.eform label.ekeep{font-size:.8rem}.eresume button{padding:6px 9px}}
 
 .ereport{width:min(92%,1120px);margin:30px auto 48px;font-size:1.02rem}
 .ertop,.ertop>div,.ertop button,.ernext,.ernext button,.erend,.ereras button,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
@@ -582,3 +593,51 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 @media(max-width:500px){.eyfocus{margin:14px 0 22px}.eyfocus button{gap:5px;padding:9px 3px;font-size:.88rem}.ertouch>div:first-child button{flex:.84}.eyearrange{font-size:.82rem}}
 @media(max-width:350px){.eyfocus button svg{display:none}}
 @media print{.xen .eytopic[hidden]{display:block!important}.eytopic{break-inside:avoid;margin-bottom:24px}.eyfocus{display:none}}
+
+/* Reading guide, topic sections and the ordered industry comparison */
+.erhighlights{margin:22px 0;border-block:1px solid var(--edge);max-width:78ch}
+.erhighlights button{display:grid;grid-template-columns:5.7em minmax(0,1fr) auto;align-items:center;text-align:left;gap:14px;padding:13px 2px;width:100%;font-size:1rem;line-height:1.55}
+.erhighlights button+button,.erbasis dl>div+div,.erindustries li+li{border-top:1px solid var(--edge)}
+.erhighlights b,.erhighlights svg,.erbasis dt,.erwhen strong{color:var(--teal)}
+.erhighlights button:hover span{text-decoration:underline;text-underline-offset:4px}
+.erhighlights button:hover svg{transform:translateX(2px)}
+.xen .erchapter .erkey,.erwhen{color:#405e70;font-size:.98rem}
+.erchapter .elede strong{color:var(--navy);font-weight:660}
+.erexplain{margin-top:8px}
+.eytopic .epattern{margin:13px 0 0;text-align:left}
+.erindustries{list-style:none;margin:17px 0 25px;padding:0;border-block:1px solid var(--edge);max-width:80ch}
+.erindustries li{display:grid;grid-template-columns:3.75rem 1fr;align-items:start;padding:22px 2px;gap:10px}
+.erindustries li>span{font:520 2.1rem/1 var(--serif);color:var(--teal);padding-top:.05em;font-variant-numeric:tabular-nums}
+.erindustries li:first-child>span{color:#af3b32}
+.erindustries li:first-child h2{color:#096860}
+.xen .erindustries h2,.xen .erportrait h2,.xen .ernote h2{font:560 1.68rem/1.2 var(--serif);letter-spacing:-.018em;margin:0 0 6px;color:var(--navy);text-wrap:pretty}
+.xen .erportrait h2,.xen .ernote h2{font-size:1.42rem;color:var(--teal)}
+.erportrait{max-width:76ch;border-left:3px solid #c49754;padding:3px 0 3px 19px;margin:25px 0}
+.erportrait small,.erbasis dd small{display:block;color:#496672;font-size:.836rem;margin-top:6px;line-height:1.56}
+.ernote p+p{margin-top:.4rem}
+.erwhen{margin:19px 0 10px}
+.erwhen p{margin:0 0 7px}
+.erbasis dl{max-width:76ch;margin:10px 0}
+.erbasis dl>div{display:grid;grid-template-columns:minmax(130px,24%) minmax(0,1fr);gap:13px;padding:12px 0}
+.erbasis dt{font-weight:640}
+.erbasis dd{margin:0}
+.erbasis dd small{margin-top:2px}
+@media(max-width:640px){
+ .erhighlights button{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:11px 0;font-size:.945rem}
+ .erhighlights b{font-size:.86rem}
+ .erhighlights svg{grid-column:2;grid-row:1/span 2}
+ .erindustries li{grid-template-columns:2rem 1fr;gap:9px;padding:17px 0}
+ .erindustries li>span{font-size:1.48rem}
+ .xen .erindustries h2{font-size:1.41rem;line-height:1.22}
+ .xen .erportrait h2,.xen .ernote h2{font-size:1.32rem}
+ .erportrait{padding-left:14px;margin:18px 0}
+ .erbasis dl>div{display:block}
+ .erbasis dt{margin:0 0 4px}
+ .xen .erchapter .erkey,.erwhen{font-size:.92rem}
+ .erwhen .etextlink,.erbasis summary{min-height:42px}
+}
+@media print{
+ .erhighlights,.erwhen:empty{display:none}
+ .erpoint,.erportrait,.ernote,.erindustries li,.erwhen{break-inside:avoid}
+ .erindustries li{padding:10pt 0}
+}
