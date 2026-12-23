@@ -10,8 +10,11 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 
 - See your year in [career](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=career), [love](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=love) or [money](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=money).
 - Compare six strengths within one chart. Select a row for a real-life example.
-- Read about twelve areas of life, including work, money, relationships, family and moving.
-- Look back at past years and explore the themes for this year and the next five.
+- See your top three industries in order and why the first one fits your strengths.
+- Read a traditional sketch of a partner’s personality and appearance, how you make decisions together and where you might disagree.
+- Explore all twelve topics, including a child’s temperament, friendships and how much space you and your siblings need.
+- Look back at past years, see two turning points in your working life and explore this year and the next five.
+- Open “Watch for” to see a specific risk and a practical response for each topic.
 - Read [how a Zi Wei chart works](https://chengzhiying12-ux.github.io/ziwei/en/guide/) or [how to choose your birth hour](https://chengzhiying12-ux.github.io/ziwei/en/birth-time/).
 
 ## Time and privacy
@@ -20,7 +23,7 @@ Use the clock time at your birthplace. The English calculator accepts AM/PM, 24-
 
 You can read your chart for free without an account. The calculator runs in your browser. Your birth details and reading stay on your device. The share button opens the public calculator without those details. The [city data](https://chengzhiying12-ux.github.io/ziwei/en/licenses/geonames.txt) is adapted from GeoNames under CC BY 4.0.
 
-**Returning to a reading.** In English, save a chart to open it later in the same browser. The Chinese version remembers the latest reading and section on this device for 7 days by default. You can clear it or switch this off. Manually saved charts are separate. Clearing browser data can remove both.
+**Returning to a reading.** In both languages, this browser remembers your last reading and the section you viewed for seven days by default. Open the same site in the same browser and select “Continue reading” to return to that section. Each language keeps its own entry. You can clear it or switch off automatic saving. Use “Save” to keep charts separately on this device. Clearing browser data can remove both.
 
 **Usage counts.** By default, the site adds visits and opened readings to daily totals by site, language and source. These totals count actions without assigning you an ID. You can turn counts off in the footer.
 
