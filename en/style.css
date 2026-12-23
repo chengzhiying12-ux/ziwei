@@ -330,9 +330,9 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .xen details[open]>summary .lucide-chevron-down{transform:rotate(180deg)}
 .eoptions{margin:0}.eoptions summary{width:max-content;min-height:24px}
 .eoptions>div{background:#fcfefeec;border:1px solid var(--edge);padding:16px 18px;border-radius:10px;font-size:.9rem;margin-top:10px}
-.eoptions label{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;cursor:pointer;font-weight:600}
-.eoptions label small{margin-top:2px;font-weight:400}
-.eoptions input{flex:none;width:16px;height:16px;margin:3px 0 0;accent-color:var(--teal)}
+.echeckgroup label{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;cursor:pointer;font-weight:600}
+.echeckgroup label small{margin-top:2px;font-weight:400}
+.echeckgroup input{flex:none;width:16px;height:16px;margin:3px 0 0;accent-color:var(--teal)}
 .eerror,.eform .ewarn{color:var(--deep);font-weight:540}.eerror{font-size:.925rem;border-left:3px solid var(--red);padding:6px 10px;background:#fff2ed}
 .xen .eprimary{justify-content:center;gap:13px;font:620 1.045rem/1.4 var(--normal);color:white;letter-spacing:.002em;background:linear-gradient(110deg,#b33834,#c0483d 50%,#b63832);box-shadow:0 7px 18px #9b383427,inset 0 0 0 1px #a6322f33;min-height:55px;border-radius:10px;padding:12px 24px;text-decoration:none;transition:transform .22s,box-shadow .22s}
 .xen .eprimary:hover{background:#aa3432;box-shadow:0 7px 20px #9b383442;color:white;transform:translateY(-1px)}
@@ -466,6 +466,39 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .eform label.ekeep{gap:9px;cursor:pointer;color:#365e69;line-height:1.4;font-size:.862rem;min-height:27px}
 .ekeep input{width:17px;height:17px;flex-shrink:0;accent-color:var(--teal);margin:0}
 @media(max-width:430px){.eform label.ekeep{font-size:.8rem}.eresume button{padding:6px 9px}}
+/* Keep the three required choices together. Time-zone corrections are optional. */
+.eoptions summary{max-width:100%;flex-wrap:wrap;min-height:34px;gap:7px}
+.eoptions summary em{font-size:.83rem;color:var(--soft);font-style:normal;font-weight:440}
+.eoptions .elabel{flex-wrap:wrap}
+.echeckgroup{border-top:1px solid var(--edge);padding-top:14px;margin-top:15px}
+.eform fieldset .eerror,.eoptions .eerror{margin-top:9px}
+.eform .elabel button{min-height:25px}
+.eform select,.eform button,.eform input{scroll-margin-block:100px}
+.eoptions .elabel button{white-space:normal}
+@media(max-width:480px){
+ .eform{gap:12px;margin-top:17px}
+ .eform .elabel{margin-bottom:4px}
+ .eform .esex .elabel{margin-bottom:0}
+ .eform .eoptions>div{padding:12px 10px}
+ .eform .elabel button,.eoptions summary{font-size:.875rem}
+ .elabel .einline{gap:6px}
+ .emast.epromo small{font-size:.875rem}
+ .eform label.ekeep{font-size:.875rem;line-height:1.25}
+}
+@media(max-width:480px) and (max-height:790px){
+ .xen .ehero{padding-top:17px}
+ .emast h1,.emast.epromo h1{margin:6px 0 7px}
+ .emast.epromo small{margin-top:5px}
+ .eform{gap:9px;margin-top:12px}
+}
+@media(max-width:365px){
+ .eform .elabel{flex-wrap:wrap}
+ .eform .esex{gap:7px}
+ .eswitch{gap:6px}
+ .eform .esex .elabel{flex-wrap:nowrap;gap:3px}
+ .eform .eselect select{padding-left:6px;padding-right:18px}
+ .eform .eselect svg{width:12px;right:4px}
+}
 
 .ereport{width:min(92%,1120px);margin:30px auto 48px;font-size:1.02rem}
 .ertop,.ertop>div,.ertop button,.ernext,.ernext button,.erend,.ereras summary,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
