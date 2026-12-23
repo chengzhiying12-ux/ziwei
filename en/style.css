@@ -441,8 +441,8 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 @media(max-width:430px){.eform label.ekeep{font-size:.8rem}.eresume button{padding:6px 9px}}
 
 .ereport{width:min(92%,1120px);margin:30px auto 48px;font-size:1.02rem}
-.ertop,.ertop>div,.ertop button,.ernext,.ernext button,.erend,.ereras button,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
-.ertop,.ernext,.erend,.erindex button,.ereras button{justify-content:space-between}
+.ertop,.ertop>div,.ertop button,.ernext,.ernext button,.erend,.ereras summary,.erchoices button,.eryears button,.eryear-key,.erindex button,.erextra button,.erwatch summary{display:flex;align-items:center;gap:8px}
+.ertop,.ernext,.erend,.erindex button,.ereras summary{justify-content:space-between}
 .ertop{font-size:.87rem;flex-wrap:wrap;gap:5px;color:#385d6d}.ertop button{padding:7px 2px;color:var(--teal);font-weight:580}
 .ertop>div{gap:18px}.ertop>div>button+span{border-left:1px solid var(--line);padding-left:16px}
 
@@ -506,9 +506,27 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
 .erpair>div+div{background:#fcf4f0}
 .erpair strong{color:var(--teal)}.erpair>div+div strong{color:#9f3b36}
 .errelated{font-size:1rem}.errelated>div{gap:9px 24px;margin-top:10px}
-.ereras{margin-top:18px}.ereras button{width:100%;padding:14px 0;text-align:left;border-bottom:1px solid var(--edge);font-size:1rem}
-.ereras button span:first-child{width:142px;color:#325d6d;font-variant-numeric:tabular-nums}
-.ereras button span+span{flex:1}.ereras button[data-now=true] span{color:var(--teal);font-weight:650}
+.ereras{margin-top:18px}
+.ereras summary{cursor:pointer;list-style:none}
+.ereras summary::-webkit-details-marker{display:none}
+.ereras details[open] svg{transform:rotate(180deg)}
+.ereras details[open] summary{border-bottom:0}
+.ereras details p{margin:0;padding:0 0 16px;border-bottom:1px solid var(--edge)}
+.ercurrent b,.erpeaks strong{color:var(--teal)}
+.erpeaks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--edge);margin:18px 0}
+.erpeaks article{padding:20px 24px 18px 0;break-inside:avoid}
+.erpeaks article+article{border-left:1px solid var(--edge);padding:20px 0 18px 24px}
+.erpeaks strong{font-variant-numeric:tabular-nums}
+.erpeaks h3{margin:7px 0;font-size:1.16rem;line-height:1.4}
+.erpeaks p{margin:0}
+@media(max-width:660px){
+ .erpeaks{grid-template-columns:1fr}
+ .erpeaks article,.erpeaks article+article{padding:15px 0}
+ .erpeaks article+article{border-left:0;border-top:1px solid var(--edge)}
+}
+.ereras summary{width:100%;padding:14px 0;text-align:left;border-bottom:1px solid var(--edge);font-size:1rem}
+.ereras summary span:first-child{width:142px;color:#325d6d;font-variant-numeric:tabular-nums}
+.ereras summary span+span{flex:1}.ereras details[data-now=true] summary span{color:var(--teal);font-weight:650}
 .ereras em{background:#e4f5f3;font-style:normal;font-size:.8rem;border-radius:5px;margin-left:9px;padding:3px 6px}
 .erwatch{margin-top:22px}.erwatch details{border-top:1px solid var(--edge);padding:15px 0}
 .erwatch summary{font:550 1.48rem/1.3 var(--serif);gap:15px}.erwatch summary span:first-child{color:#ad4b40;font-size:1.3rem;min-width:30px}
@@ -543,7 +561,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .erindex button{padding:13px 0}.erextra{padding:10px 3%;gap:3px}
  .erextra button{font-size:.85rem;padding:6px 8px}
  .erpair{gap:8px;margin:16px 0}.erpair>div{padding:13px 15px}
- .ereras button{font-size:.91rem;display:grid;grid-template-columns:1fr 18px;gap:3px}
+ .ereras summary{font-size:.91rem;display:grid;grid-template-columns:1fr 18px;gap:3px}
  .ereras svg{grid-column:2;grid-row:1 / span 2}
  .erwatch summary{font-size:1.28rem;gap:10px}.erwatch details>div{padding-left:0}
  .eryears{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
@@ -560,7 +578,7 @@ dialog.wide{width:min(610px,92vw)}dialog::backdrop{background:#0d283f66;backdrop
  .xen .erchapter[hidden],.xen .eryear[hidden],.xen .eprint{display:block!important}
  .xen .erchapter+.erchapter{break-before:page}
  .xen .erchapter h1{font-size:25pt}.xen .erchapter h2{font-size:17pt}.xen .erchapter p{font-size:11pt;line-height:1.6;margin-bottom:8px}
- .xen .erchapter .ereras button{display:flex!important}
+ .xen .erchapter .ereras summary{display:flex!important}
  .xen .erwatch details::details-content{display:block!important;content-visibility:visible!important}
  .xen .erwatch details,.xen .erpast,.xen .eryear{break-inside:avoid}
 }
