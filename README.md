@@ -6,6 +6,14 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 
 [Find your Chinese birth hour](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/?src=github) · [Compare 8:59 am and 9:01 am](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/clock/?src=github)
 
+## Start with a question
+
+- [Which three industries fit you best?](https://chengzhiying12-ux.github.io/ziwei/en/career/?src=github)
+- [What might your partner be like?](https://chengzhiying12-ux.github.io/ziwei/en/partner/?src=github)
+- [What do people pay you for?](https://chengzhiying12-ux.github.io/ziwei/en/money/?src=github)
+
+Each link opens the birth form and takes you straight to that part of your reading. To send someone a question, choose a topic at the end of your reading. They enter their own details.
+
 ## What you can explore
 
 - See your year in [career](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=career), [love](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=love) or [money](https://chengzhiying12-ux.github.io/ziwei/en/?src=github&focus=money).
@@ -34,6 +42,8 @@ This repository contains the published website. Please keep private birth detail
 ## 星鉴紫微斗数
 
 [中文版](https://chengzhiying12-ux.github.io/ziwei/)和[英文版](https://chengzhiying12-ux.github.io/ziwei/en/)均可免费使用。出生资料在浏览器内计算。分享链接不含生日和命盘。
+
+可以先选一个想知道的问题，填完资料直接看答案。[最适合哪三个行业](https://chengzhiying12-ux.github.io/ziwei/?src=github&topic=career) · [另一半是什么样的人](https://chengzhiying12-ux.github.io/ziwei/?src=github&topic=love) · [靠什么挣钱](https://chengzhiying12-ux.github.io/ziwei/?src=github&topic=money)
 
 **微信里点了返回怎么办？** 中文版会保留填好的资料。如果关掉了网页，7 天内用同一台手机、同一个微信或浏览器打开原网址，点「继续上次解读」，就能回到上次看的栏目。换手机、换网址或清理缓存后，可能找不到这条记录。
 
