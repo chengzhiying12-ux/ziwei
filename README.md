@@ -6,6 +6,10 @@ Xingjian is a free Chinese astrology calculator. It gives a plain-English readin
 
 [Find your Chinese birth hour](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/?src=github) · [Compare 8:59 am and 9:01 am](https://chengzhiying12-ux.github.io/ziwei/en/birth-hours/clock/?src=github)
 
+[![Career, love and money. Compare this year and next.](en/art/share-year.jpg)](https://chengzhiying12-ux.github.io/ziwei/en/year-ahead/?src=github)
+
+[Compare this year and next](https://chengzhiying12-ux.github.io/ziwei/en/year-ahead/?src=github) · One birth chart, two lunar years. Switch years to see how a question about work, relationships or money changes.
+
 ## Start with a question
 
 - [Which three industries fit you best?](https://chengzhiying12-ux.github.io/ziwei/en/career/?src=github)
@@ -27,7 +31,7 @@ Each link opens the birth form and takes you straight to that part of your readi
 
 ## Time and privacy
 
-Use the clock time at your birthplace. The English calculator accepts AM/PM, 24-hour time and approximate time ranges. Choose a city to check the local offset on your birth date. Historical time-zone coverage varies by browser. You can enter an offset yourself.
+Use the clock time at your birthplace. The English calculator accepts AM/PM, 24-hour time and approximate time ranges. If you only know the hour, choose **Time range**. To check the local offset on your birth date, open **Birth city & chart settings** and select your city. Historical time-zone coverage varies by browser. You can enter an offset yourself.
 
 You can read your chart for free without an account. The calculator runs in your browser. Your birth details and reading stay on your device. The share button opens the public calculator without those details. The [city data](https://chengzhiying12-ux.github.io/ziwei/en/licenses/geonames.txt) is adapted from GeoNames under CC BY 4.0.
 
